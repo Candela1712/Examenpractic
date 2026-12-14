@@ -3,7 +3,6 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 class TasquesAdapter : RecyclerView.Adapter<TascaViewHolder>() {
-
     private var tasques = listOf<Tasca>()
 
     fun setTasques(novesTasques: List<Tasca>) {
