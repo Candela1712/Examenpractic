@@ -34,5 +34,6 @@
         app:labelVisibilityMode="labeled"
         app:itemTextColor="@color/black"
         app:itemIconTint="@color/black"
-        android:backgroundTint="@color/white"/>
+        android:backgroundTint="@color/white"
+        app:menu="@menu/menu_bottom_nav" />
 </LinearLayout>
