@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Examen practic</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_wifi">Wifi</string>
+    <string name="nav_send">Send</string>
+
 </resources>
